@@ -2,6 +2,8 @@ Welcome to the LArCV wiki!
 
 Please add as much information to this as possible! Other people and your future self will be very thankful!
 
+You can find other LArLite/LArSoft related notes [here](https://github.com/twongjirad/LArLiteSoftCookBook/wiki).
+
 ## Topics
 
 * [A tutorial on training and analyzing a neutrino-ID network using our tools](https://github.com/LArbys/UBImageNetTune/wiki)
