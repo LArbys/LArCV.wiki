@@ -4,5 +4,5 @@ Please add as much information to this as possible! Other people and your future
 
 ## Topics
 
-* [A tutorial on training and analyzing a neutrino-ID network using our tools.](https://github.com/LArbys/UBImageNetTune/wiki)
+* [A tutorial on training and analyzing a neutrino-ID network using our tools](https://github.com/LArbys/UBImageNetTune/wiki)
 * [Notes on the interaction information included in the ROI data product]()
