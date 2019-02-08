@@ -3,7 +3,7 @@
 Updated 2/7/2019. Current source tag: v08_00_00_03. This was the current production branch.
 
 * using uboonecode branch: `feature/tmw_superafix_mcreco`
-* using ubcv branch:`feature/tmw_superafix_mcreco`
+* using ubcv branch:`feature/tmw_ubdl_ssnetintegration`
 * using larcv branch: `ubdl_dev`
 
 ## building larcv
