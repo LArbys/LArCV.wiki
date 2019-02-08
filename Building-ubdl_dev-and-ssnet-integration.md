@@ -29,6 +29,8 @@ Updated 2/7/2019. Current source tag: v08_00_00_03. This was the current product
 * cloned in localproducts folder
 * checked out branch v4.3.1
 * source autogen.sh (got ./version.sh permission denied)
-* created build directory
-* `cmake ../` in build dir: configuration seems to finish OK
-* `make -j4`
+* created `build` and `install` directory
+* `cmake ../ -DCMAKE_INSTALL_PREFIX=(install dir)` in build dir: configuration seems to finish OK
+* `make -j4`: OK
+* `make install`: OK
+
