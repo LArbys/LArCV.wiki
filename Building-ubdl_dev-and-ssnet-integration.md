@@ -23,3 +23,12 @@ Updated 2/7/2019. Current source tag: v08_00_00_03. This was the current product
 * cleaned build with `mrb z`
 * reran `mrbsetenv`
 * built with `mrb i -j4`
+
+## libzmq
+
+* cloned in localproducts folder
+* checked out branch v4.3.1
+* source autogen.sh (got ./version.sh permission denied)
+* created build directory
+* `cmake ../` in build dir: configuration seems to finish OK
+* `make -j4`
